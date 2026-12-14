@@ -1,35 +1,87 @@
-LinkIM  ·  FONTARIX
-从一句问候，到一片晚霞
+LinkIM  ·  从一句问候，到一片晚霞
+FONTARIX
 
-欢迎打开上一级目录的「开始浏览.html」。建议将完整展映全部解压到同一文件夹，浏览时无需网络。
+片长  2 分 42 秒
+画质  1920 × 1080
+原创配乐  《潮汐来信》
 
-界面与演示数据
-应用与个人空间来自本地演示环境。聊天和语音呼叫通过正式客户端的界面及隔离情境展示。四按钮的等待画面由用户提供。工作台使用演示统计。会员展示不表示已开放销售。
+「到海边了吗？」
+「刚到，给你看今天的晚霞。」
 
-品牌图标采用 LinkIM 项目现有素材，玻璃羽翼背景为本次生成。影片配乐《潮汐来信》为本次编写的原创合成器乐。照片使用项目现有演示图库。
+两个朋友在聊天里为影集挑选封面。翻到群文件，还能找到他们的《海岸的三种光》。
 
-# 朋友圈演示配图
+离线观看
+解压展映包，用浏览器打开「开始浏览.html」，即可按章节播放影片、查看界面原图和操作实录。
 
-- [water.jpg · Pexels](https://www.pexels.com/photo/stunning-coastal-sunset-over-silhouetted-horizon-34692557/)
-- [dusk.jpg · Pexels](https://www.pexels.com/photo/scenic-view-of-a-beach-sunset-14494810/)
-- [waves.jpg · Pexels](https://www.pexels.com/photo/stunning-orange-sunset-over-ocean-waves-36959875/)
-- [path.jpg · Pexels](https://www.pexels.com/photo/autumn-forest-pathway-with-golden-foliage-34363698/)
-- [maple.jpg · Pexels](https://www.pexels.com/photo/serene-forest-pathway-at-sunrise-in-autumn-30501193/)
-- [trees.jpg · Pexels](https://www.pexels.com/photo/forest-during-dawn-226721/)
-- [rain.jpg · Pexels](https://www.pexels.com/photo/wet-city-street-19542148/)
-- [street.jpg · Pexels](https://www.pexels.com/photo/a-rainy-night-scene-with-street-lights-and-cars-28058381/)
-- [wet.jpg · Pexels](https://www.pexels.com/photo/view-of-a-wet-street-in-city-in-the-evening-18854361/)
-- [cat.jpg · Pexels](https://www.pexels.com/photo/ginger-cat-lying-on-windowsill-19756666/)
-- [book.jpg · Pexels](https://www.pexels.com/photo/a-room-full-of-books-and-stacks-of-books-27938545/)
-- [loaf.jpg · Pexels](https://www.pexels.com/photo/freshly-baked-croissants-on-tray-30528624/)
-- [desk.jpg · Pexels](https://www.pexels.com/photo/cozy-sunlit-home-office-with-plants-and-laptop-37410573/)
-- [shelf.jpg · Pexels](https://www.pexels.com/photo/books-on-bookshelves-13617521/)
-- [forest.jpg · Pexels](https://www.pexels.com/photo/fog-over-mountains-and-forest-9725979/)
-- [hills.jpg · Pexels](https://www.pexels.com/photo/fog-and-sunlight-over-hills-and-mountains-10615070/)
-- [mist.jpg · Pexels](https://www.pexels.com/photo/beautiful-green-trees-covered-by-fog-11952286/)
-- [film.jpg · Pexels](https://www.pexels.com/photo/retro-camera-and-film-rolls-on-desk-15994866/)
-- [sky.jpg · Pexels](https://www.pexels.com/photo/white-cloudy-blue-sky-at-daytime-216596/)
-- [cloud.jpg · Pexels](https://www.pexels.com/photo/white-clouds-in-the-blue-sky-8726317/)
-- [iced.jpg · Pexels](https://www.pexels.com/photo/book-beside-a-glass-of-coffee-12206455/)
-- [latte.jpg · Pexels](https://www.pexels.com/photo/close-up-of-a-coffee-with-latte-art-on-a-table-in-a-cafe-16186792/)
-- [espresso.jpg · Pexels](https://www.pexels.com/photo/latte-art-and-books-in-cozy-cafe-setting-34064827/)
+片中对话与语音呼叫为功能演示。后台统计、会员价格和用量均为示例。
+
+照片来源  ·  Pexels
+
+海边日落  ·  water.jpg
+https://www.pexels.com/photo/stunning-coastal-sunset-over-silhouetted-horizon-34692557/
+
+沙滩晚霞  ·  dusk.jpg
+https://www.pexels.com/photo/scenic-view-of-a-beach-sunset-14494810/
+
+夕阳与海浪  ·  waves.jpg
+https://www.pexels.com/photo/stunning-orange-sunset-over-ocean-waves-36959875/
+
+秋日林间小径  ·  path.jpg
+https://www.pexels.com/photo/autumn-forest-pathway-with-golden-foliage-34363698/
+
+清晨的枫林  ·  maple.jpg
+https://www.pexels.com/photo/serene-forest-pathway-at-sunrise-in-autumn-30501193/
+
+破晓时的树林  ·  trees.jpg
+https://www.pexels.com/photo/forest-during-dawn-226721/
+
+雨后街面  ·  rain.jpg
+https://www.pexels.com/photo/wet-city-street-19542148/
+
+雨夜车灯  ·  street.jpg
+https://www.pexels.com/photo/a-rainy-night-scene-with-street-lights-and-cars-28058381/
+
+傍晚街景  ·  wet.jpg
+https://www.pexels.com/photo/view-of-a-wet-street-in-city-in-the-evening-18854361/
+
+窗台上的橘猫  ·  cat.jpg
+https://www.pexels.com/photo/ginger-cat-lying-on-windowsill-19756666/
+
+旧书与书堆  ·  book.jpg
+https://www.pexels.com/photo/a-room-full-of-books-and-stacks-of-books-27938545/
+
+刚出炉的羊角面包  ·  loaf.jpg
+https://www.pexels.com/photo/freshly-baked-croissants-on-tray-30528624/
+
+窗边书桌  ·  desk.jpg
+https://www.pexels.com/photo/cozy-sunlit-home-office-with-plants-and-laptop-37410573/
+
+书架  ·  shelf.jpg
+https://www.pexels.com/photo/books-on-bookshelves-13617521/
+
+山林晨雾  ·  forest.jpg
+https://www.pexels.com/photo/fog-over-mountains-and-forest-9725979/
+
+山间日光  ·  hills.jpg
+https://www.pexels.com/photo/fog-and-sunlight-over-hills-and-mountains-10615070/
+
+雾中树林  ·  mist.jpg
+https://www.pexels.com/photo/beautiful-green-trees-covered-by-fog-11952286/
+
+相机与胶卷  ·  film.jpg
+https://www.pexels.com/photo/retro-camera-and-film-rolls-on-desk-15994866/
+
+晴空流云  ·  sky.jpg
+https://www.pexels.com/photo/white-cloudy-blue-sky-at-daytime-216596/
+
+蓝天白云  ·  cloud.jpg
+https://www.pexels.com/photo/white-clouds-in-the-blue-sky-8726317/
+
+书与冰咖啡  ·  iced.jpg
+https://www.pexels.com/photo/book-beside-a-glass-of-coffee-12206455/
+
+咖啡拉花  ·  latte.jpg
+https://www.pexels.com/photo/close-up-of-a-coffee-with-latte-art-on-a-table-in-a-cafe-16186792/
+
+咖啡馆里的书  ·  espresso.jpg
+https://www.pexels.com/photo/latte-art-and-books-in-cozy-cafe-setting-34064827/
