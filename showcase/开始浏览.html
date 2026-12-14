@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7fc">
+<meta name="description" content="LinkIM 影像集，收录消息、语音通话、联系人、朋友圈、群文件、会员中心、云空间、设置、管理后台与官网。">
+<title>LinkIM · 从一句问候，到一片晚霞</title>
+<link rel="icon" href="./展映素材/bird.png">
+<style>*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#19182a;--violet:#603dd6;--shade:#6c6679;--paper:#fbfaff;--gutter:clamp(24px,5.8vw,105px);font-family:Inter,"Segoe UI","PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;line-height:1.5;color:var(--ink);font-synthesis:none;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body,h1,h2,h3,p{margin:0}
+body{background:var(--paper);-webkit-tap-highlight-color:transparent}
+svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.symbols{width:0;height:0;position:absolute}
+a{color:inherit;text-decoration:none}
+button,a{font:inherit;cursor:pointer;touch-action:manipulation;transition:transform .23s ease,background .23s,color .23s,box-shadow .23s}
+button{color:inherit;appearance:none;background:transparent;border:0;padding:0}button:active,a:active{transform:scale(.975)}
+button:focus-visible,a:focus-visible{outline:3px solid #a781ff;outline-offset:5px}
+[hidden]{display:none!important}
+img,video{display:block;max-width:100%}
+.wrap{width:min(1450px,100% - 2*var(--gutter));margin-inline:auto}
+.nav{height:84px;position:absolute;top:0;left:0;right:0;z-index:4}
+.navrow,.nav nav,.brand,.nav-play,.overline,.actions,.actions>*,.phone-jump,.heading,.chapter-head,.chapter,.sign,footer>.wrap,.up,.topbar,.bottombar,.tools,.choices,.scene-no,.filters,.card .tagbar,.nav-tag,.playstamp{display:flex;align-items:center}
+.navrow{height:100%;justify-content:space-between}
+.brand{font-family:"Segoe UI",Inter,sans-serif;font-size:29px;font-weight:760;letter-spacing:-1.45px;padding-right:5px;gap:11px}
+.brand img{width:40px;height:40px;box-shadow:0 3px 6px #26193d15,0 0 0 1px #25203707;border-radius:11px}
+.nav nav{gap:38px;font-size:15px;font-weight:550}
+.nav a:not(.brand):hover,nav button:hover,footer a:not(.brand):hover,.actions>:not(.primary):hover{color:var(--violet)}
+.nav-play{gap:8px;border:1px solid #20163426;padding:9px 19px;border-radius:30px;font-size:14px;background:#ffffff57;backdrop-filter:blur(16px);white-space:nowrap}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(136deg,#fffdfa 0,#f9f3fe 53%,#d9caff)}
+.hero:before{content:"";position:absolute;inset:0;background:url("展映素材/wing.webp") 100% 65%/115% auto no-repeat;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(99deg,#fffdfbec 2%,#fffdfb88 36%,transparent 67%);z-index:-1}
+.inside{display:flex;min-height:clamp(665px,54vw,850px);position:relative;padding:144px 0 89px;align-items:center}
+.intro{z-index:2;position:relative;width:53%}
+.overline{font-weight:650;font-size:14px;letter-spacing:.125em;color:var(--violet);gap:15px}
+.overline span{height:1px;width:33px;background:currentColor;opacity:.65}
+h1,h2{line-height:1.18;font-weight:795;letter-spacing:-.053em}
+h1{font-size:clamp(51px,5.85vw,99px);margin:31px 0 25px}
+h1 em{font-style:normal;background:linear-gradient(116deg,#5934ce,#8e4cbc 44%,#c6544f);color:#6d43d6;background-clip:text;-webkit-text-fill-color:transparent}
+.intro p,.bands p{font-size:clamp(16px,1.27vw,21px);line-height:1.95;color:#56536b;max-width:32em}
+.actions{gap:30px;margin-top:41px;font-weight:600}
+.actions>*{justify-content:center;gap:10px;font-size:16px}
+.primary{color:white;border-radius:100px;background:#2a2145;box-shadow:0 12px 26px -7px #3c216259;padding:16px 28px}
+.primary small{font-size:14px;opacity:.8;font-weight:520}
+.primary:hover{background:var(--violet);transform:translateY(-3px);box-shadow:0 10px 27px -7px #4c2ec175}
+.devices{position:absolute;width:51%;height:100%;right:-.5%;inset-block:0}
+.poster-glow{position:absolute;inset:12% -10% 2% 0;background:radial-gradient(ellipse,#fff0d3cf,transparent 65%);filter:blur(33px)}
+.device{position:absolute;width:43%;border-radius:12% / 5.4%;isolation:isolate;aspect-ratio:9/20;--rot:-10deg;display:block;transform:rotate(var(--rot));box-shadow:0 0 0 4px #211b23,0 0 0 6px #c5bfc7,0 0 0 6.5px #211b23,0 40px 76px #391a543d,0 12px 21px #3c296632;transition:transform .52s cubic-bezier(.19,.75,.33,1),box-shadow .52s}
+.device img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.device.front{--rot:7deg;top:17%;right:7%;z-index:1}
+.device.back{left:10%;top:22%;width:39%}
+.device:hover,.device:focus-visible{transform:translateY(-14px) rotate(calc(var(--rot)*.65));z-index:2;box-shadow:0 0 0 4px #211b23,0 0 0 6px #c5bfc7,0 0 0 6.5px #211b23,0 66px 110px #2b125c55}
+.phone-jump{position:absolute;z-index:3;bottom:19%;left:2%;padding:12px 19px 12px 12px;gap:11px;font-size:16px;border-radius:44px;background:#ffffffe8;box-shadow:0 18px 36px #2a163c26;border:1px solid white;backdrop-filter:blur(28px)}
+.phone-jump>span{width:42px;aspect-ratio:1;display:grid;place-items:center;background:#ebe6ff;color:#6b40cb;border-radius:100%;font-size:20px}
+.phone-jump:hover{transform:translateY(-5px)}
+.cinema,.gallery{padding:84px 0}
+.cinema{background:linear-gradient(115deg,#151424,#201937 75%,#22203d);color:#fff}
+.cinema .overline{color:#c3adff}
+.heading{justify-content:space-between;align-items:end;margin-bottom:39px;gap:24px}
+h2{font-size:clamp(32px,3.5vw,57px);margin-top:17px}
+.fine{color:var(--shade);font-size:15px;padding-bottom:4px}
+.cinema .fine,.subtle{color:#c2bbd6}
+.theatre{display:grid;grid-template-columns:minmax(0,1fr) clamp(272px,23vw,320px);align-items:center;gap:clamp(22px,2.6vw,46px)}
+#movie{width:100%;aspect-ratio:16/9;border-radius:18px;background:#0b0b18;box-shadow:0 18px 45px #0c092755}
+.chapter-head{justify-content:space-between;font-size:16px;font-weight:600;margin:0 12px 16px}
+.chapter-head time{font-variant-numeric:tabular-nums;color:#c8c2de;font:13px "Segoe UI",sans-serif}
+#chapters{display:grid;gap:4px}
+.chapter{gap:22px;color:#eee9ff;min-height:clamp(39px,3.6vw,53px);border-radius:12px;padding:7px 13px;min-width:0;text-align:left;line-height:1.25;font-size:15px}
+.chapter time{color:#b6aece;font-size:13px;font-variant-numeric:tabular-nums}
+.chapter[aria-current=true]{background:#f1eaff1b;font-weight:650}
+.chapter[aria-current=true]:after{content:"";margin-left:auto;width:7px;height:7px;background:#c69aff;border-radius:50%;box-shadow:0 0 10px #c69aff}
+.chapter:hover{background:#f1eaff10}
+.subtle{font-size:14px;margin-top:21px}
+.filters{gap:8px;flex-wrap:wrap;margin:3px 0 29px}
+.filters button{flex-shrink:0;padding:10px 20px;border-radius:30px;border:1px solid #ddd8ed;background:#ffffff9c;font-size:15px}
+.filters button[aria-pressed=true]{color:white;background:#262237;border-color:transparent}
+.filters button[aria-pressed=false]:hover{background:#eee8ff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 24px}
+.card{text-align:left;display:block;border-radius:19px;animation:open .38s both}
+.card .cover{overflow:hidden;display:block;border-radius:18px;box-shadow:0 1px 2px #251f3c14,0 10px 20px -11px #271d3b24;position:relative;isolation:isolate}
+.card img{height:auto;aspect-ratio:16/9;width:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,.67,.21,1);background:#eee9f7}
+.card:hover img{transform:scale(1.037)}
+.playstamp{font-size:12px;color:white;padding:4px 10px;gap:5px;position:absolute;bottom:10px;right:12px;z-index:1;border-radius:22px;background:#1512259e;backdrop-filter:blur(16px)}
+.tagbar{gap:12px;margin-top:15px;font-weight:600;font-size:17px;line-height:1.45}
+.tagbar small{color:#817891;font-size:14px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.tagbar svg{margin-left:auto;margin-right:5px;color:#736880;transform:rotate(-45deg)}
+.card:hover .tagbar{color:var(--violet)}
+.member{margin-bottom:85px}
+.bands{display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden;border-radius:34px;background:linear-gradient(100deg,#e8e6ff,#eee2ff 51%,#ffe5d8);padding:72px 6%}
+.bands p{margin-top:19px;max-width:27em}
+.tall-art{position:absolute;z-index:-1;width:39%;left:62%;height:100%}
+.tall-art img{width:47%;box-shadow:0 12px 32px #4d295130;transform:rotate(13deg);position:absolute;top:20%;border-radius:19px}
+.tall-art img+img{top:-6%;left:54%}
+footer{border-top:1px solid #e6e3f3}
+footer>.wrap{justify-content:space-between;padding:38px 0 63px;gap:32px}
+.sign,.brand{flex:none;white-space:nowrap}.sign{gap:27px}.sign b{color:#5b566c;letter-spacing:.14em;font-size:14px}
+footer p{min-width:0;font-size:13px;color:var(--shade);line-height:1.8}
+footer p a{border-bottom:1px solid currentColor}
+.up{font-size:14px;gap:8px;white-space:nowrap}
+.up svg{transform:rotate(-90deg)}
+@keyframes open{from{opacity:.05;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+html:has(dialog[open]){overflow:hidden}
+#light{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;background:#0d0c16;color:#f9f8ff;border:0;overscroll-behavior:contain;outline:none}
+#light[open]{animation:reveal .24s both}
+#light::backdrop{background:#0d0c16}
+.viewer{height:100%;display:grid;grid-template-rows:auto 1fr auto}
+.topbar,.bottombar{background:#151322;justify-content:space-between;gap:20px;padding:15px 3vw}
+.topbar{padding-top:calc(15px + env(safe-area-inset-top));z-index:2}
+.bottombar{padding-bottom:calc(15px + env(safe-area-inset-bottom));min-height:64px}
+.scene-no{gap:15px;min-width:0;flex:1}
+#pos{color:#b9afcf;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#label{font-size:18px;font-weight:610;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.choices{gap:5px;padding:4px;border-radius:30px;background:#ffffff0d;max-width:100%;overflow:auto}
+.choices button,#waypoints button{white-space:nowrap;flex-shrink:0;color:#d7d3e9;font-size:14px;border-radius:30px;padding:7px 16px}
+.choices button[aria-pressed=true],#waypoints button[aria-pressed=true]{background:#f8f5ff;color:#171126}
+.tools{gap:10px;flex:1;justify-content:flex-end}
+.tools>*,.dir{display:grid;place-items:center;width:42px;height:42px;font-size:19px;border-radius:50%;background:rgba(244,248,255,.085);color:white;flex-shrink:0}
+.tools>:hover,.dir:hover,.choices button[aria-pressed=false]:hover,#waypoints button[aria-pressed=false]:hover{background:rgba(244,248,255,.19)}
+.tools [aria-pressed=true]{background:#7149d9}
+#mediaWrap{position:relative;min-height:0;min-width:0;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#272537,#0f0e18 82%)}
+#display{position:absolute;inset:10px 6.5vw;outline:none;overflow:hidden;display:grid;place-items:center;touch-action:pan-y pinch-zoom;overscroll-behavior:contain}
+#display>img,#display>video{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0;max-height:100%;max-width:100%;animation:reveal .24s both}
+#display img{cursor:zoom-in;user-select:none;touch-action:inherit}
+#display.enlarged{display:block;overflow:auto;touch-action:auto;scrollbar-color:#5d5673 transparent}
+#display.enlarged img{width:max(112%,1100px);margin-inline:auto;max-width:none;height:auto;max-height:none;cursor:zoom-out;touch-action:auto}
+#display.enlarged[data-kind=raw] img{width:clamp(430px,74%,930px)}
+#display.enlarged[data-kind=raw].wide img{width:max(139%,1150px)}
+#display.enlarged[data-kind=tall] img{width:clamp(320px,67%,820px)}
+#display.enlarged.dragging img{cursor:grabbing}
+#display[data-kind=movie]{display:block}
+.dir{position:absolute;top:calc(50% - 24px);z-index:1;width:48px;height:48px;font-size:21px;background:#3c384880;backdrop-filter:blur(8px)}
+.dir.prev{left:1.4vw}.dir.prev svg{transform:rotate(180deg)}.dir.next{right:1.4vw}
+.bottombar p{font-size:15px}
+.bottombar span{font-size:13px;color:#c5c0d9}
+#waypoints{display:flex;gap:6px;overflow-x:auto;max-width:100%;overscroll-behavior:contain}
+#waypoints button{background:#292538}
+@keyframes reveal{from{opacity:.2}to{opacity:1}}
+@media(min-width:1800px){.hero:before{background-size:100% auto;background-position:60% 60%}}
+@media(max-width:1170px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .theatre{grid-template-columns:1fr}
+ .theatre aside,.theatre #movie{max-width:100%;min-width:0}
+ #chapters{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .chapter{gap:11px}
+ .chapter-head{margin:0 8px 12px}
+ .topbar{gap:13px;padding-inline:21px}.tools{flex:0}
+ .choices button{padding-inline:12px}
+ .scene-no{gap:8px}.nav nav{gap:28px}
+ .bands p{max-width:46vw}
+ .devices{top:5%}
+}
+@media(max-width:900px){
+ .inside{min-height:610px}
+ .intro p{font-size:15px}.devices{top:10%}
+ .intro .actions{gap:17px}.primary{padding:15px 22px}
+ .actions>*{font-size:15px}
+ .phone-jump{bottom:31%;padding:8px 13px 8px 9px;font-size:14px;left:3%}
+ .phone-jump>span{width:33px}
+ .heading{align-items:start;flex-direction:column;gap:13px;margin-bottom:28px}
+ .cinema,.gallery{padding:61px 0}
+ .filters{gap:6px}
+ .filters button{padding:9px 16px;font-size:14px}
+ .sign{flex-direction:column;align-items:start;gap:8px}
+ .topbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+ .viewer{grid-template-columns:minmax(0,1fr)}
+ .choices{grid-column:1/3;grid-row:2;justify-self:center}
+ .tools{grid-row:1;grid-column:2}
+ .bottombar{flex-direction:column;text-align:center;justify-content:center;gap:7px;padding:9px 14px calc(10px + env(safe-area-inset-bottom))}
+ #display{inset:8px 0}
+ .dir{width:38px;height:38px;top:calc(50% - 19px)}
+ #display.enlarged[data-kind=tall] img{max-width:100%;width:620px}
+}
+@media(max-width:760px){
+ :root{--gutter:22px}
+ .nav{height:68px}.brand{font-size:24px;gap:9px}.brand img{width:33px;height:33px;border-radius:9px}
+ .nav nav{gap:15px;font-size:13px}.nav-play{display:none}
+ .inside{display:block;padding:107px 0 0;min-height:0}
+ .intro{width:100%;text-align:center}.overline{font-size:12px;gap:11px}
+ .intro .overline,.intro .actions{justify-content:center}
+ h1{font-size:clamp(42px,10.5vw,64px);margin:18px 0}
+ .intro p{font-size:15px;line-height:1.75;max-width:31em;margin-inline:auto;text-wrap:balance}
+ .actions{margin-top:25px;gap:16px}.primary{padding:14px 19px}
+ .devices{position:relative;width:min(100%,435px);height:auto;aspect-ratio:1.12;margin:18px auto 0;top:auto;right:auto}
+ .hero:before{background-size:auto 97%;background-position:center bottom}
+ .hero:after{background:linear-gradient(#fffafdf7 15%,#fffaff78 48%,transparent 74%)}
+ .phone-jump{bottom:18%;left:3%}
+ .device.back{top:20%}.device.front{top:9%;right:8%}.device{width:44%}
+ .grid{grid-template-columns:1fr;gap:26px}
+ .filters{flex-wrap:nowrap;overflow-x:auto;margin:0 -22px 20px;padding:3px 22px 7px;scrollbar-width:none}
+ .filters::-webkit-scrollbar,.choices::-webkit-scrollbar,#waypoints::-webkit-scrollbar{display:none}
+ .tagbar{margin-top:11px;font-size:16px}
+ .heading{margin-bottom:21px}.fine{font-size:13px}
+ .cinema,.gallery{padding:48px 0}
+ .theatre{gap:20px}.chapter{font-size:13px;gap:8px;padding-inline:9px}
+ .chapter time{font-size:12px}#chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .chapter-head{font-size:14px;margin-bottom:8px}.subtle{font-size:13px}
+ #movie{border-radius:12px}
+ .member{margin-bottom:48px}
+ .bands{border-radius:24px;display:block;padding:35px 24px 0}.bands p{max-width:none;font-size:15px;line-height:1.7}
+ .bands h2{font-size:29px}
+ .tall-art{position:relative;left:4%;width:91%;height:auto;aspect-ratio:1.32;margin-top:39px}
+ .tall-art img{border-radius:14px}.tall-art img+img{top:4%}
+ .bands .actions{gap:17px;flex-wrap:wrap}.bands .actions>*{font-size:14px}
+ .bands .primary{padding:12px 15px}
+ footer>.wrap{flex-wrap:wrap;gap:22px;padding-block:27px 40px}
+ .sign{flex-direction:row;align-items:center;gap:18px}.sign b{font-size:12px}
+ footer p{order:3}.up{font-size:13px}
+ .tools>*{width:35px;height:35px;font-size:17px}.tools{gap:6px}
+ .topbar{padding:calc(9px + env(safe-area-inset-top)) 12px 8px}
+ #label{font-size:16px}#pos{font-size:12px}
+ .choices button,#waypoints button{padding:7px 11px;font-size:13px}
+ .choices{gap:2px;padding:3px}.bottombar p{font-size:13px}.bottombar span{font-size:12px}
+ .bottombar{min-height:68px}
+ .dir{font-size:18px;background:#15192499;backdrop-filter:none;top:auto;bottom:6px;width:35px;height:35px}
+ #mediaWrap:has(#display[data-kind=movie]) .dir{bottom:62px}
+ #display.enlarged[data-kind=raw] img{width:140%}
+ #display.enlarged[data-kind=tall] img{max-width:100%}
+}
+@media(max-width:460px){
+ .nav nav button{display:none}.desktop{display:none}
+ h2{font-size:28px}.intro p{font-size:14px}
+ .sign b{display:none}.hero .primary{gap:8px;font-size:14px;padding:13px 18px}
+ .intro .actions{gap:19px}.primary small{font-size:13px}
+}
+@media(max-width:355px){
+ :root{--gutter:15px}.nav nav{gap:12px}.intro .actions{gap:13px}
+ .primary small,#pos{display:none}.filters{margin-inline:-15px;padding-inline:15px}
+ h1{font-size:39px}.chapter{font-size:12px}.bands{padding-inline:18px}
+ .choices button{padding:7px 8px;font-size:12px}.scene-no{gap:0}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .topbar{display:flex;align-items:center;padding:5px 14px}.choices{max-width:55%;justify-self:auto}.choices button{padding:4px 10px;font-size:12px}
+ .tools>*{width:32px;height:32px}.bottombar{display:none}#display{inset:0 46px}
+}
+@media(prefers-reduced-motion:reduce){
+ :root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg"><defs>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.3c0-1.1 1.3-1.8 2.3-1.2l12.1 7.7a1.4 1.4 0 0 1 0 2.4L8.3 20.9c-1 .6-2.3-.1-2.3-1.2z"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+ <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12m-12 0L18 6"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6m2 5 6 6"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2q1 4 6 6l2-3 5 2v4q0 2-3 2C11 21 3 13 3 6q0-3 2-3Z"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol>
+</defs></svg>
+<header class="nav" id="home">
+ <div class="wrap navrow"><a class="brand" href="#home"><img src="展映素材/bird.png" alt="">LinkIM</a>
+  <nav><a href="#cinema">产品影片</a><a href="#gallery">高清画廊</a><button class="tall-open">会员长图</button></nav>
+  <a class="nav-play" href="LinkIM · 完整展映.mp4" download><svg><use href="#down"/></svg>下载影片</a>
+ </div>
+</header>
+<main>
+ <section class="hero"><div class="wrap inside">
+  <div class="intro">
+   <div class="overline">FONTARIX<span></span>产品影像集</div>
+   <h1>从一句问候，<br><em>到一片晚霞</em></h1>
+   <p>把海边的日落发给朋友，聊几句，再约一次日落。<br class="desktop">跟着 LinkIM，走过一段有照片也有声音的日常。</p>
+   <div class="actions">
+    <button id="showReel" class="primary"><svg><use href="#play"/></svg>播放影片 <small>02:42</small></button>
+    <a href="#gallery">看海报<svg><use href="#arr"/></svg></a>
+   </div>
+  </div>
+  <div class="devices">
+   <div class="poster-glow"></div>
+   <button class="device back" data-id="inbox" aria-label="放大消息首页"><img src="界面原图/01 消息首页.png" alt="对话列表"></button>
+   <button class="device front" data-id="talk" aria-label="放大好友聊天"><img src="界面原图/03 好友聊天.png" alt="好友对话中的晚霞"></button>
+   <button class="phone-jump" data-id="voice" aria-label="查看语音通话海报"><span><svg><use href="#phone"/></svg></span><b>语音通话</b><svg><use href="#chevron"/></svg></button>
+  </div>
+ </div></section>
+ <section class="cinema" id="cinema">
+  <div class="wrap">
+   <div class="heading"><div><div class="overline">01 <span></span>完整展映</div><h2>跟着画面，走进 LinkIM</h2></div>
+    <div class="fine">全高清横版　·　原创配乐《潮汐来信》</div>
+   </div>
+   <div class="theatre">
+    <video id="movie" preload="metadata" poster="展映素材/intro.webp" controls playsinline aria-label="LinkIM 完整展映，含原创器乐配乐" src="LinkIM · 完整展映.mp4"></video>
+    <aside><div class="chapter-head">影片章节<time id="time">00:00 / 02:42</time></div>
+     <div id="chapters"></div>
+    </aside>
+   </div>
+   <p class="subtle" id="playerInfo">选择章节可跳转播放。下方画廊可查看界面原图与单项操作实录。</p>
+  </div>
+ </section>
+ <section id="gallery" class="gallery wrap">
+  <div class="heading"><div><div class="overline">02 <span></span>高清画廊</div><h2>放大看，每个细节</h2></div>
+   <div class="fine">36 张 4K 海报　·　36 张界面原图　·　13 段操作实录</div>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="界面分类"></div>
+  <div class="grid" id="cards"></div>
+ </section>
+ <section id="member" class="member wrap">
+  <div class="bands"><div><div class="overline">03 <span></span>会员中心</div><h2>一页看完，从头到底</h2>
+  <p>等级、权益、实际用量和群聊名额，一直看到权益手册最后一项。</p>
+  <div class="actions"><button class="primary tall-open">浏览全页长图<svg><use href="#arr"/></svg></button><button id="seeMember"><svg><use href="#play"/></svg>操作实录</button></div></div>
+  <div class="tall-art" aria-hidden="true"><img loading="lazy" src="界面原图/23 会员中心 VIP.png" alt=""><img loading="lazy" src="界面原图/26 会员中心 我的用量.png" alt=""></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><div class="sign"><a class="brand" href="#home"><img src="./展映素材/bird.png" alt="">LinkIM</a><b>FONTARIX</b></div>
+<p>聊天和语音呼叫为隔离演示，管理端采用示例统计。会员档位与价格仅作界面展示。<br><a href="展映素材/作品说明.txt">作品说明与图片来源</a></p>
+<a class="up" href="#home">回到顶部 <svg><use href="#arr"/></svg></a></div></footer>
+<dialog id="light" aria-labelledby="label">
+ <div class="viewer">
+ <div class="topbar"><div class="scene-no"><span id="pos"></span><h3 id="label"></h3></div>
+  <div class="choices" id="choices" aria-label="查看模式" role="group"></div>
+  <div class="tools"><button title="切换缩放" aria-label="切换缩放" id="zoom"><svg><use href="#expand"/></svg></button>
+   <a aria-label="保存此素材" title="保存此素材" id="save" download><svg><use href="#down"/></svg></a>
+   <button aria-label="关闭" id="close" title="关闭"><svg><use href="#x"/></svg></button></div>
+ </div>
+ <div id="mediaWrap">
+ <div id="display" tabindex="0" aria-label="展示区域"></div>
+ <button class="dir prev" id="prev" aria-label="上一张"><svg><use href="#chevron"/></svg></button>
+ <button class="dir next" id="next" aria-label="下一张"><svg><use href="#chevron"/></svg></button>
+ </div>
+ <div class="bottombar">
+  <p id="caption"></p><span id="source"></span>
+  <div id="waypoints" hidden></div>
+ </div>
+ </div>
+</dialog>
+<script>const data={"scenes":[{"id":"inbox","chapter":0,"label":"消息首页","title":"每一句问候|都有回音","desc":"置顶常聊的朋友和群，打开消息就能看到。","theme":"wing","accent":"focus","index":0,"num":"01","heading":"每一句问候，都有回音","poster":"高清画廊/01 消息首页.png","raw":"界面原图/01 消息首页.png","thumb":"展映素材/01.webp","movie":"操作实录/01 消息与玻璃菜单.mp4","note":"安卓客户端实拍。"},{"id":"menu","chapter":0,"label":"玻璃菜单","title":"轻点右上角|玻璃菜单展开","desc":"扫一扫、加好友、建群，常用入口随手可及。","theme":"mist","accent":"focus","index":1,"num":"02","heading":"轻点右上角，玻璃菜单展开","poster":"高清画廊/02 玻璃菜单.png","raw":"界面原图/02 玻璃菜单.png","thumb":"展映素材/02.webp","movie":"操作实录/01 消息与玻璃菜单.mp4","note":"安卓客户端实拍。"},{"id":"talk","chapter":0,"label":"好友聊天","title":"今天的晚霞|先发给你","desc":"看，太阳像一颗橘子，一点点掉进了海里。","theme":"dusk","accent":"sea","index":2,"num":"03","heading":"今天的晚霞，先发给你","poster":"高清画廊/03 好友聊天.png","raw":"界面原图/03 好友聊天.png","thumb":"展映素材/03.webp","movie":"","note":"正式客户端页面，使用演示对话。"},{"id":"talk-emoji","chapter":0,"label":"表情面板","title":"这句话|让表情来说","desc":"左右滑动，在笑脸、手势和心情之间切换。","theme":"peach","accent":"focus","index":3,"num":"04","heading":"这句话，让表情来说","poster":"高清画廊/04 表情面板.png","raw":"界面原图/04 表情面板.png","thumb":"展映素材/04.webp","movie":"操作实录/02 表情滑动.mp4","note":"正式客户端页面，使用演示对话。"},{"id":"direct","chapter":0,"label":"好友聊天设置","title":"每段对话|都有自己的偏好","desc":"找聊天记录、设特别关心，或暂时免打扰。","theme":"mist","accent":"focus","index":4,"num":"05","heading":"每段对话，都有自己的偏好","poster":"高清画廊/05 好友聊天设置.png","raw":"界面原图/05 好友聊天设置.png","thumb":"展映素材/05.webp","movie":"操作实录/03 好友聊天设置.mp4","note":"安卓客户端实拍。"},{"id":"timer","chapter":0,"label":"阅后即焚","title":"读完之后|保留多久","desc":"从 30 秒到 4 周，按这段对话的需要设置。","theme":"wing","accent":"focus","index":5,"num":"06","heading":"读完之后，保留多久","poster":"高清画廊/06 阅后即焚.png","raw":"界面原图/06 阅后即焚.png","thumb":"展映素材/06.webp","movie":"操作实录/03 好友聊天设置.mp4","note":"安卓客户端实拍。"},{"id":"block","chapter":0,"label":"阻止截屏","title":"截屏限制|单独开关","desc":"在支持的设备上，可单独开启这段对话的截屏限制。","theme":"night","accent":"focus","index":6,"num":"07","heading":"截屏限制，单独开关","poster":"高清画廊/07 阻止截屏.png","raw":"界面原图/07 阻止截屏.png","thumb":"展映素材/07.webp","movie":"操作实录/03 好友聊天设置.mp4","note":"安卓客户端实拍。"},{"id":"voice","chapter":0,"label":"语音通话","title":"这一刻|想听听你的声音","desc":"等朋友接听时，也可以缩到小窗继续聊天。","theme":"voice","accent":"ring","index":7,"num":"08","heading":"这一刻，想听听你的声音","poster":"高清画廊/08 语音通话.png","raw":"界面原图/08 语音通话.png","thumb":"展映素材/08.webp","movie":"","note":"正式语音呼叫页，使用隔离的等待状态展示，未拨打真实号码。"},{"id":"caller-user","chapter":0,"label":"通话等待画面","title":"等一声|「喂？」","desc":"麦克风、免提与挂断都在手边。","theme":"midnight","accent":"ring","index":8,"num":"09","heading":"等一声，「喂？」","poster":"高清画廊/09 通话等待画面.png","raw":"界面原图/09 通话等待画面.png","thumb":"展映素材/09.webp","movie":"","note":"用户提供的通话等待截图，已裁去模拟器外框。"},{"id":"group-final","chapter":1,"label":"群聊设置","title":"晚霞收集社|今天去哪拍","desc":"查看群公告、成员与相册，或直接打开群文件。","theme":"peach","accent":"focus","index":9,"num":"10","heading":"晚霞收集社，今天去哪拍","poster":"高清画廊/10 群聊设置.png","raw":"界面原图/10 群聊设置.png","thumb":"展映素材/10.webp","movie":"操作实录/04 群聊设置.mp4","note":"安卓客户端实拍。"},{"id":"groupfiles-final","chapter":1,"label":"群文件","title":"海边的照片|一起挑","desc":"影集、原片和拍摄计划，一处上传，按需筛选。","theme":"dusk","accent":"sea","index":10,"num":"11","heading":"海边的照片，一起挑","poster":"高清画廊/11 群文件.png","raw":"界面原图/11 群文件.png","thumb":"展映素材/11.webp","movie":"操作实录/05 群文件.mp4","note":"安卓客户端实拍。"},{"id":"contacts","chapter":1,"label":"联系人 · 我的好友","title":"常联系的人|分组找","desc":"从全部切到特别关心，或按兴趣找朋友。","theme":"mist","accent":"focus","index":11,"num":"12","heading":"常联系的人，分组找","poster":"高清画廊/12 联系人 我的好友.png","raw":"界面原图/12 联系人 我的好友.png","thumb":"展映素材/12.webp","movie":"操作实录/06 好友分组.mp4","note":"安卓客户端实拍。"},{"id":"discover","chapter":2,"label":"发现","title":"最近如何|去看看吧","desc":"从底部的「发现」进入朋友圈。","theme":"wing","accent":"focus","index":12,"num":"13","heading":"最近如何，去看看吧","poster":"高清画廊/13 发现.png","raw":"界面原图/13 发现.png","thumb":"展映素材/13.webp","movie":"操作实录/07 发现与封面展开.mp4","note":"安卓客户端实拍。"},{"id":"moments","chapter":2,"label":"朋友圈","title":"把落日|分给大家","desc":"把等待日落的十分钟，留在一组照片里。","theme":"sun","accent":"sea","index":13,"num":"14","heading":"把落日，分给大家","poster":"高清画廊/14 朋友圈.png","raw":"界面原图/14 朋友圈.png","thumb":"展映素材/14.webp","movie":"操作实录/07 发现与封面展开.mp4","note":"安卓客户端实拍。"},{"id":"opened","chapter":2,"label":"朋友圈封面","title":"轻点封面|远山就展开了","desc":"抬眼是云海，往下还有朋友们的近况。","theme":"hills","accent":"hills","index":14,"num":"15","heading":"轻点封面，远山就展开了","poster":"高清画廊/15 朋友圈封面.png","raw":"界面原图/15 朋友圈封面.png","thumb":"展映素材/15.webp","movie":"操作实录/07 发现与封面展开.mp4","note":"安卓客户端实拍。"},{"id":"blur","chapter":2,"label":"朋友圈 · 滚动","title":"轻轻滑过|光影跟着走","desc":"照片从标题下方滑过，模糊的色彩留在顶栏。","theme":"latte","accent":"mood","index":15,"num":"16","heading":"轻轻滑过，光影跟着走","poster":"高清画廊/16 朋友圈 滚动.png","raw":"界面原图/16 朋友圈 滚动.png","thumb":"展映素材/16.webp","movie":"操作实录/08 朋友圈与顶栏模糊.mp4","note":"安卓客户端实拍。"},{"id":"feedmid","chapter":2,"label":"朋友圈 · 窗边","title":"午后的阳光|被猫占了","desc":"看看好友分享的照片，顺手给小猫点个赞。","theme":"amber","accent":"mood","index":16,"num":"17","heading":"午后的阳光，被猫占了","poster":"高清画廊/17 朋友圈 窗边.png","raw":"界面原图/17 朋友圈 窗边.png","thumb":"展映素材/17.webp","movie":"操作实录/08 朋友圈与顶栏模糊.mp4","note":"安卓客户端实拍。"},{"id":"feedb","chapter":2,"label":"朋友圈 · 书店","title":"拐个弯|发现一家小书店","desc":"两张书店的照片，让人想去翻翻旧书。","theme":"book","accent":"books","index":17,"num":"18","heading":"拐个弯，发现一家小书店","poster":"高清画廊/18 朋友圈 书店.png","raw":"界面原图/18 朋友圈 书店.png","thumb":"展映素材/18.webp","movie":"","note":"安卓客户端实拍。"},{"id":"feedc","chapter":2,"label":"朋友圈 · 山野","title":"换个角度|看见山雾","desc":"同一座山，两种光线，并排看看有何不同。","theme":"hills","accent":"hills","index":18,"num":"19","heading":"换个角度，看见山雾","poster":"高清画廊/19 朋友圈 山野.png","raw":"界面原图/19 朋友圈 山野.png","thumb":"展映素材/19.webp","movie":"操作实录/09 朋友圈摄影日记.mp4","note":"安卓客户端实拍。"},{"id":"feedd","chapter":2,"label":"朋友圈 · 街角","title":"灯亮了|雨也停了","desc":"旧相机和雨后的街道，都是今天的收藏。","theme":"midnight","accent":"city","index":19,"num":"20","heading":"灯亮了，雨也停了","poster":"高清画廊/20 朋友圈 街角.png","raw":"界面原图/20 朋友圈 街角.png","thumb":"展映素材/20.webp","movie":"操作实录/09 朋友圈摄影日记.mp4","note":"安卓客户端实拍。"},{"id":"mine","chapter":3,"label":"我的","title":"从头像开始|认识我","desc":"头像下方，好友、群聊、收藏和云空间一目了然。","theme":"ocean","accent":"focus","index":20,"num":"21","heading":"从头像开始，认识我","poster":"高清画廊/21 我的.png","raw":"界面原图/21 我的.png","thumb":"展映素材/21.webp","movie":"操作实录/10 头像放大与收回.mp4","note":"安卓客户端实拍。"},{"id":"expanded","chapter":3,"label":"头像与封面","title":"下拉放大|松手收回","desc":"头像随手势舒展，再轻轻回到原位。","theme":"mist","accent":"focus","index":21,"num":"22","heading":"下拉放大，松手收回","poster":"高清画廊/22 头像与封面.png","raw":"界面原图/22 头像与封面.png","thumb":"展映素材/22.webp","movie":"操作实录/10 头像放大与收回.mp4","note":"安卓客户端实拍。"},{"id":"m0","chapter":3,"label":"会员中心 · VIP","title":"先看看|有哪些权益","desc":"在会员中心查看权益说明、各档用量与方案。","theme":"orchid","accent":"focus","index":22,"num":"23","heading":"先看看，有哪些权益","poster":"高清画廊/23 会员中心 VIP.png","raw":"界面原图/23 会员中心 VIP.png","thumb":"展映素材/23.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"svip","chapter":3,"label":"会员中心 · SVIP","title":"切换等级|比较云空间","desc":"点选不同方案，查看空间、单个文件和收藏额度。","theme":"peach","accent":"focus","index":23,"num":"24","heading":"切换等级，比较云空间","poster":"高清画廊/24 会员中心 SVIP.png","raw":"界面原图/24 会员中心 SVIP.png","thumb":"展映素材/24.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"black","chapter":3,"label":"会员中心 · 黑钻","title":"黑钻权益|逐项查看","desc":"云空间、单个文件和群人数，三项额度并排查看。","theme":"night","accent":"focus","index":24,"num":"25","heading":"黑钻权益，逐项查看","poster":"高清画廊/25 会员中心 黑钻.png","raw":"界面原图/25 会员中心 黑钻.png","thumb":"展映素材/25.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"m2","chapter":3,"label":"会员中心 · 我的用量","title":"还剩多少|直接看用量","desc":"个人空间、云表情和收藏，逐项对照已用与可用。","theme":"ocean","accent":"focus","index":25,"num":"26","heading":"还剩多少，直接看用量","poster":"高清画廊/26 会员中心 我的用量.png","raw":"界面原图/26 会员中心 我的用量.png","thumb":"展映素材/26.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"m4","chapter":3,"label":"会员中心 · 群聊名额","title":"我创建的群|占了几个名额","desc":"分别查看创建、加入和不同群人数档位的用量。","theme":"mist","accent":"focus","index":26,"num":"27","heading":"我创建的群，占了几个名额","poster":"高清画廊/27 会员中心 群聊名额.png","raw":"界面原图/27 会员中心 群聊名额.png","thumb":"展映素材/27.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"m7","chapter":3,"label":"会员中心 · 权益手册","title":"滑到最后|翻看权益手册","desc":"按群聊、传输、收藏、形象和社交查看细项。","theme":"orchid","accent":"focus","index":27,"num":"28","heading":"滑到最后，翻看权益手册","poster":"高清画廊/28 会员中心 权益手册.png","raw":"界面原图/28 会员中心 权益手册.png","thumb":"展映素材/28.webp","movie":"操作实录/11 会员中心从头到底.mp4","note":"会员页面用于展示，当前未开放购买。"},{"id":"cloud","chapter":4,"label":"云空间","title":"把旅途|装进云端","desc":"从「我的」进入，分类找影集、原片和旅行清单。","theme":"forest","accent":"hills","index":28,"num":"29","heading":"把旅途，装进云端","poster":"高清画廊/29 云空间.png","raw":"界面原图/29 云空间.png","thumb":"展映素材/29.webp","movie":"操作实录/12 云空间文件.mp4","note":"安卓客户端实拍。"},{"id":"settings","chapter":4,"label":"设置","title":"把常用选项|调得更顺手","desc":"管理登录设备，查看隐私、通知和外观选项。","theme":"wing","accent":"focus","index":29,"num":"30","heading":"把常用选项，调得更顺手","poster":"高清画廊/30 设置.png","raw":"界面原图/30 设置.png","thumb":"展映素材/30.webp","movie":"操作实录/13 设置与转场.mp4","note":"安卓客户端实拍。"},{"id":"colors","chapter":4,"label":"外观设置","title":"今天喜欢|哪种颜色","desc":"选择浅色、深色或跟随系统，再挑一款主题色。","theme":"peach","accent":"focus","index":30,"num":"31","heading":"今天喜欢，哪种颜色","poster":"高清画廊/31 外观设置.png","raw":"界面原图/31 外观设置.png","thumb":"展映素材/31.webp","movie":"","note":"安卓客户端实拍。"},{"id":"motion","chapter":4,"label":"动画设置","title":"快一点|还是慢一点","desc":"试试不同的页面转场，再调到顺手的节奏。","theme":"ocean","accent":"focus","index":31,"num":"32","heading":"快一点，还是慢一点","poster":"高清画廊/32 动画设置.png","raw":"界面原图/32 动画设置.png","thumb":"展映素材/32.webp","movie":"操作实录/13 设置与转场.mp4","note":"安卓客户端实拍。"},{"id":"website","chapter":5,"label":"产品官网","title":"初次见面|这是 LinkIM","desc":"在官网认识产品，选择适合自己的版本。","theme":"wing","accent":"web","index":32,"num":"33","heading":"初次见面，这是 LinkIM","poster":"高清画廊/33 产品官网.png","raw":"界面原图/33 产品官网.png","thumb":"展映素材/33.webp","movie":"","note":"来自 LinkIM 官网的实际页面。"},{"id":"site-more","chapter":5,"label":"官网 · 功能介绍","title":"从手机|看到电脑","desc":"浏览功能介绍，看看不同屏幕上的聊天体验。","theme":"mist","accent":"web","index":33,"num":"34","heading":"从手机，看到电脑","poster":"高清画廊/34 官网 功能介绍.png","raw":"界面原图/34 官网 功能介绍.png","thumb":"展映素材/34.webp","movie":"","note":"来自 LinkIM 官网的实际页面。"},{"id":"console","chapter":5,"label":"管理后台 · 示例数据","title":"打开管理台|掌握近况","desc":"从工作台查看用户、消息和群组的概况。","theme":"orchid","accent":"web","index":34,"num":"35","heading":"打开管理台，掌握近况","poster":"高清画廊/35 管理后台 示例数据.png","raw":"界面原图/35 管理后台 示例数据.png","thumb":"展映素材/35.webp","movie":"","note":"实际管理端界面，使用隔离的演示数据。"},{"id":"console-more","chapter":5,"label":"管理后台 · 运营概览","title":"沿着曲线|看见变化","desc":"查看用户增长、活跃与消息量趋势。图中为示例数据。","theme":"ocean","accent":"web","index":35,"num":"36","heading":"沿着曲线，看见变化","poster":"高清画廊/36 管理后台 运营概览.png","raw":"界面原图/36 管理后台 运营概览.png","thumb":"展映素材/36.webp","movie":"","note":"实际管理端界面，使用隔离的演示数据。"}],"chapters":["消息与通话","群与好友","发现与朋友圈","我的与会员","云空间与设置","官网与管理端"],"jumps":[["消息与聊天",0],["语音通话",32.4],["群设置与好友",37.2],["发现与朋友圈",52.8],["我的与头像",87.6],["会员中心",96],["云空间与设置",121.2],["官网与管理端",141.6]]};</script>
+<script>'use strict';
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+const film=$('#movie'),dialog=$('#light'),display=$('#display'),track=$('#chapters');
+const icon=id=>`<svg aria-hidden="true"><use href="#${id}"/></svg>`;
+const clips=data.scenes;
+const clock=t=>[Math.floor(t/60),Math.floor(t%60)].map(n=>String(n).padStart(2,'0')).join(':');
+const noMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let selected=-1,visible=clips,playing=-1,current=null,kind='poster',lastFilter='';
+function scrollToReel(){
+ const theatre=$('.theatre'),r=theatre.getBoundingClientRect(),height=Math.min(r.height,film.getBoundingClientRect().height);
+ window.scrollTo({top:Math.max(0,scrollY+r.top-Math.max(20,(innerHeight-height)*.45)),behavior:noMotion?'instant':'smooth'});
+}
+function playReel(t){
+ if(dialog.open)dialog.close();
+ if(Number.isFinite(t))film.currentTime=t;
+ film.play().catch(()=>{$('#playerInfo').innerText='请使用上方影片播放器，或从页首下载原片。'});
+ scrollToReel();
+}
+$('#showReel').onclick=()=>playReel(0);
+track.innerHTML=data.jumps.map(([label,t],i)=>`<button class="chapter" data-idx="${i}"><time>${clock(t)}</time><span>${label}</span></button>`).join('');
+track.onclick=e=>{const n=e.target.closest('button');if(n)playReel(data.jumps[+n.dataset.idx][1])};
+function tick(){
+ $('#time').textContent=clock(film.currentTime)+' / 02:42';
+ const i=data.jumps.findLastIndex(q=>q[1]<=film.currentTime+.02);
+ if(playing!==i){playing=i;$$('.chapter').forEach((e,j)=>e.setAttribute('aria-current',String(i===j)))}
+}
+film.ontimeupdate=tick;film.onseeked=tick;tick();
+const tabs=['全部',...data.chapters],filters=$('#filters');
+filters.innerHTML=tabs.map((x,i)=>`<button data-chapter="${i-1}">${x}</button>`).join('');
+const tile=c=>`<button class="card" data-id="${c.id}" aria-label="${c.num} ${c.label}"><span class="cover">
+<img loading="lazy" decoding="async" width="960" height="540" src="${c.thumb}" alt="${c.heading}">
+${c.movie?' <span class="playstamp">'+icon('play')+'有实录</span>':''}</span>
+<span class="tagbar"><small>${c.num}</small>${c.label}${icon('arr')}</span></button>`;
+function filter(i){
+ selected=i;
+ $$('#filters button').forEach((el,x)=>el.setAttribute('aria-pressed',String(x===i+1)));
+ visible=clips.filter(c=>i===-1||c.chapter===i);
+ $('#cards').innerHTML=visible.map(tile).join('');
+}
+filters.onclick=e=>{const tab=e.target.closest('button');if(tab){filter(+tab.dataset.chapter);const r=tab.getBoundingClientRect();if(r.right>innerWidth-15||r.left<20)filters.scrollBy({left:r.left+r.width/2-innerWidth/2,behavior:noMotion?'instant':'smooth'})}};
+filter(-1);
+const isMember=c=>c.index>=22&&c.index<=27;
+function modeSet(c){return ['poster','raw',...(c.movie?['movie']:[]),...(isMember(c)?['tall']:[])]}
+const modeLabel={poster:'4K 海报',raw:'界面原图',movie:'操作实录',tall:'会员全页'};
+const posMap=[['等级与定价',0],['权益概览',1800],['我的用量',3730],['联系人',4990],['群聊名额',6110],['权益手册',7990],['页尾',11742]];
+const way=$('#waypoints');
+way.innerHTML=posMap.map(([name,y])=>`<button data-top="${y}">${name}</button>`).join('');
+const resetScroll=()=>{display.scrollLeft=0;display.scrollTop=0};
+way.onclick=e=>{
+ const el=e.target.closest('button'),img=display.querySelector('img');if(!el||!img)return;
+ setZoom(true);
+ const ratio=img.getBoundingClientRect().width/1260;
+ display.scrollTo({top:+el.dataset.top*ratio,behavior:noMotion?'instant':'smooth'});
+};
+function setZoom(on){
+ display.classList.toggle('enlarged',on);$('#zoom').setAttribute('aria-pressed',String(on));
+ $('#zoom').title=on?'适合屏幕':'放大查看';
+}
+function zoom(event){
+ if(kind==='movie')return;
+ const img=$('#display img');if(!img)return;
+ const rect=img.getBoundingClientRect();
+ const center=event&&event.clientX&&event.clientY;
+ const x=center?(event.clientX-rect.x)/rect.width:.5,y=center?(event.clientY-rect.y)/rect.height:kind==='tall'?0:.5;
+ const on=!display.classList.contains('enlarged');
+ setZoom(on);
+ if(on){display.scrollLeft=img.offsetWidth*x-display.clientWidth*.5;display.scrollTop=img.offsetHeight*y-display.clientHeight*.5}
+ else resetScroll();
+}
+$('#zoom').onclick=()=>zoom();
+function unload(){
+ const v=display.querySelector('video');
+ if(v){v.pause();v.removeAttribute('src');v.load()}
+ display.replaceChildren();
+}
+function show(c,n='poster',record=true){
+ if(!c)return;
+ const modes=modeSet(c);
+ current=c;kind=modes.includes(n)?n:'poster';
+ film.pause();unload();
+ const movie=kind==='movie',scroll=kind==='tall';
+ if(!dialog.open)dialog.showModal();
+ $('#label').textContent=scroll?'会员中心全页':c.label;
+ $('#pos').textContent=scroll?'长图':c.num+' / '+clips.length;
+ $('#caption').textContent=scroll?'会员中心 · 从等级到权益手册':movie?c.movie.split('/')[1].slice(3,-4):c.desc;
+ $('#source').textContent=movie?'Android 端操作录屏 · 无声':c.note;
+ $('#source').hidden=scroll;way.hidden=!scroll;
+ $('#choices').innerHTML=modes.map(k=>`<button data-mode="${k}" aria-pressed="${k===kind}">${modeLabel[k]}</button>`).join('');
+ const src=scroll?'会员中心全页.png':c[kind],link=$('#save');
+ link.href=src;link.download=src.split('/').pop();
+ display.dataset.kind=kind;
+ display.className=c.chapter===5?'wide':'';
+ $('#zoom').hidden=movie;
+ setZoom(scroll);
+ resetScroll();
+ const el=document.createElement(movie?'video':'img');
+ if(!movie){
+  el.alt=scroll?'会员中心完整长图':c.label;el.draggable=false;
+ }else{
+  el.controls=true;el.playsInline=true;el.autoplay=true;el.muted=true;el.loop=true;
+  el.setAttribute('aria-label',c.label+' 操作演示');
+ }
+ el.onerror=()=>{if(el.isConnected)$('#caption').textContent='未能加载。请将完整展映解压到同一目录后重新打开。'};
+ display.append(el);el.src=src;
+ if(movie)el.play().catch(()=>{});
+ if(scroll){way.scrollLeft=0;way.querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===0)))}
+ display.focus({preventScroll:true});
+ if(record)writeHash(c,kind);
+}
+function writeHash(c,n){
+ const v='#view/'+c.num+'/'+n;
+ if(location.hash===v)return;
+ // Some browsers limit same-document history changes under file://.
+ try{history.replaceState(null,'',v)}catch(_){}
+}
+function deep(){
+ const m=location.hash.match(/^#view\/(\d\d)\/(poster|raw|movie|tall)$/);
+ if(m&&+m[1]>0&&+m[1]<=clips.length)show(clips[+m[1]-1],m[2],false);
+ else if(dialog.open)dialog.close();
+}
+function cycle(step){
+ const list=visible.includes(current)?visible:clips;
+ const i=(list.indexOf(current)+step+list.length)%list.length;
+ show(list[i],kind==='raw'?'raw':'poster')
+}
+$('#prev').onclick=()=>cycle(-1);$('#next').onclick=()=>cycle(1);
+$('#close').onclick=()=>dialog.close();
+dialog.addEventListener('close',()=>{
+ unload();
+ if(location.hash.startsWith('#view/')){try{history.replaceState(null,'',lastFilter||location.href.split('#')[0])}catch(_){}}
+});
+$('#choices').onclick=e=>{let b=e.target.closest('button');if(b&&b.dataset.mode!==kind)show(current,b.dataset.mode)};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-id]');if(b){
+  lastFilter=location.hash;
+  show(clips.find(c=>c.id===b.dataset.id));
+ }
+});
+$$('.tall-open').forEach(b=>b.onclick=()=>{lastFilter=location.hash;show(clips.find(c=>c.id==='m0'),'tall')});
+$('#seeMember').onclick=()=>{lastFilter=location.hash;show(clips.find(c=>c.id==='m0'),'movie')};
+document.addEventListener('keydown',e=>{
+ if(!dialog.open||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.target.tagName==='VIDEO'&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))return;
+ if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();cycle(e.key==='ArrowRight'?1:-1)}
+ if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();zoom()}
+});
+let grab=null,ignore=false;
+display.addEventListener('pointerdown',e=>{
+ if(e.target.tagName!=='IMG'||!e.isPrimary)return;
+ ignore=false;grab={x:e.clientX,y:e.clientY,dx:display.scrollLeft,dy:display.scrollTop,pan:display.classList.contains('enlarged')};
+ if(e.pointerType==='mouse')display.setPointerCapture(e.pointerId)
+});
+display.addEventListener('pointermove',e=>{
+ if(!grab||!e.isPrimary)return;
+ const dx=e.clientX-grab.x,dy=e.clientY-grab.y;
+ if(Math.abs(dx)+Math.abs(dy)>9)ignore=true;
+ if(grab.pan&&ignore&&e.pointerType==='mouse'){display.classList.add('dragging');display.scrollLeft=grab.dx-dx;display.scrollTop=grab.dy-dy;}
+});
+display.addEventListener('pointercancel',()=>{grab=null;display.classList.remove('dragging')});
+display.addEventListener('pointerup',e=>{
+ const g=grab;grab=null;display.classList.remove('dragging');if(!g||!e.isPrimary)return;
+ if(e.pointerType==='mouse'&&display.hasPointerCapture(e.pointerId))display.releasePointerCapture(e.pointerId);
+ const diff=e.clientX-g.x;
+ if(!g.pan&&Math.abs(diff)>54&&Math.abs(diff)>Math.abs(e.clientY-g.y)*1.45)cycle(diff<0?1:-1);
+ else if(!ignore)zoom(e);
+});
+display.onscroll=()=>{
+ if(kind!=='tall'||!display.classList.contains('enlarged'))return;
+ const im=display.querySelector('img');if(!im||!im.clientWidth)return;
+ const y=(display.scrollTop+14)*1260/im.clientWidth;
+ const j=display.scrollHeight-display.clientHeight-display.scrollTop<6?posMap.length-1:posMap.findLastIndex(([,p])=>p<=y);
+ $$('#waypoints button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)));
+};
+window.addEventListener('hashchange',deep);deep();
+</script>
+</body>
+</html>
