@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 <p align="center">
   <a href="https://raw.githubusercontent.com/Fontaris/LinkIM/main/showcase/LinkIM%20%C2%B7%20%E5%AE%8C%E6%95%B4%E5%B1%95%E6%98%A0.mp4"><img src="showcase/展映素材/intro.webp" width="100%" alt="LinkIM · 从一句问候，到一片晚霞 · 打开完整展映影片"></a>
 </p>

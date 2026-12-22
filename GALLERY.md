@@ -1,3 +1,5 @@
+**简体中文** | [English](GALLERY.en.md)
+
 [← 回到产品介绍](README.md)　·　[版本与报价](README.md#交付方案)　·　[联系作者](README.md#联系方式)
 
 # LinkIM 完整展映
